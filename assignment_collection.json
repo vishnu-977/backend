@@ -1,0 +1,89 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "SDE Assignment APIs",
+  "dateExported": "2025-08-24",
+  "version": "1.1",
+  "requests": [
+    {
+      "name": "Register User",
+      "url": "http://localhost:8000/api/auth/register",
+      "method": "POST",
+      "body": {
+        "type": "json",
+        "raw": {
+          "email": "test@example.com",
+          "password": "mypassword123"
+        }
+      },
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ]
+    },
+    {
+      "name": "Login User",
+      "url": "http://localhost:8000/api/auth/login",
+      "method": "POST",
+      "body": {
+        "type": "json",
+        "raw": {
+          "email": "test@example.com",
+          "password": "mypassword123"
+        }
+      },
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ]
+    },
+    {
+      "name": "Get Current User (Me)",
+      "url": "http://localhost:8000/api/auth/me",
+      "method": "GET"
+    },
+    {
+      "name": "Logout",
+      "url": "http://localhost:8000/api/auth/logout",
+      "method": "POST"
+    },
+    {
+      "name": "Create Lead",
+      "url": "http://localhost:8000/api/leads",
+      "method": "POST",
+      "body": {
+        "type": "json",
+        "raw": {
+          "name": "John Doe",
+          "email": "john@example.com",
+          "phone": "9876543210",
+          "status": "New"
+        }
+      },
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ]
+    },
+    {
+      "name": "Get All Leads",
+      "url": "http://localhost:8000/api/leads",
+      "method": "GET"
+    },
+    {
+      "name": "Update Lead",
+      "url": "http://localhost:8000/api/leads/<lead_id>",
+      "method": "PUT",
+      "body": {
+        "type": "json",
+        "raw": {
+          "status": "Contacted"
+        }
+      },
+      "headers": [
+        { "name": "Content-Type", "value": "application/json" }
+      ]
+    },
+    {
+      "name": "Delete Lead",
+      "url": "http://localhost:8000/api/leads/<lead_id>",
+      "method": "DELETE"
+    }
+  ]
+}
